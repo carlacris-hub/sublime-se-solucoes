@@ -94,7 +94,7 @@ export default function Termos() {
 
       <h2>12. Contato</h2>
       <p>
-        Dúvidas sobre estes termos: <a href={`mailto:${EMAIL}`}>{EMAIL}</a> ou WhatsApp +351 937 700 520.
+        Dúvidas sobre estes termos: <a href={`mailto:${EMAIL}`}>{EMAIL}</a> ou WhatsApp +55 21 99869-9607.
       </p>
     </LegalLayout>
   )

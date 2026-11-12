@@ -17,7 +17,7 @@ import imgAdriano from '../assets/projects/adriano.jpg'
 
 /* ─── CONFIGURAÇÃO DE ALTA CONVERSÃO & URGÊNCIA ─── */
 const CONFIG = {
-  wa_number: '351937700520',
+  wa_number: '5521998699607',
   wa_message: 'Olá! Quero aproveitar a promoção da Landing Page em 48h por R$ 300.',
   vagas_mes_atual: 'Vagas limitadas', // Removido número fixo para cumprir regras PT
   vagas_proximo_mes: 'Abertas',    

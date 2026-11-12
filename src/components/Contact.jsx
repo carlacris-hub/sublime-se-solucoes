@@ -9,7 +9,7 @@ export default function Contact() {
       </p>
 
       <div className="contact-methods">
-        <a href="https://wa.me/351937700520" target="_blank" rel="noopener noreferrer" className="contact-card whatsapp">
+        <a href="https://wa.me/5521998699607" target="_blank" rel="noopener noreferrer" className="contact-card whatsapp">
           <div className="contact-icon">💬</div>
           <h3>WhatsApp</h3>
           <p>Conversa rápida e direta</p>
