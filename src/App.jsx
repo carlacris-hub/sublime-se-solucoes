@@ -45,8 +45,8 @@ function HomePage() {
     <div className="app">
       <Seo
         path="/"
-        title="Criação de Websites e Landing Pages no Brasil e em Portugal · Sublime-se"
-        description="Criação de websites profissionais, landing pages e aplicações web para empresas no Brasil e em Portugal. Design moderno, rápido e focado em resultados. Fale com a gente."
+        title="Criação de Sites e Landing Pages em Maricá-RJ · Sublime-se Soluções"
+        description="Sites profissionais, landing pages e automações para pequenos negócios de Maricá-RJ, de todo o Brasil e de Portugal. Rápidos, prontos para o Google e com WhatsApp integrado."
       />
       <Header />
       <main>
