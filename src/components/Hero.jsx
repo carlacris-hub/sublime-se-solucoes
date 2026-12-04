@@ -81,6 +81,7 @@ export default function Hero() {
               alt="Projeto Euro Wine Experience — website desenvolvido pela Sublime-se Soluções"
               className="hero-project-img"
               loading="eager"
+              fetchPriority="high"
               width="800"
               height="450"
             />

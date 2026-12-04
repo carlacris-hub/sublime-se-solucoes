@@ -378,10 +378,10 @@ export default function Apresentacao() {
         path="/apresentacao"
         title="Apresentação · Sublime-se Soluções"
         description="Apresentação dos serviços da Sublime-se Soluções: sites, automação com IA e conteúdo."
+        noindex
       />
       <Head>
         <html lang="pt-BR" />
-        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <main

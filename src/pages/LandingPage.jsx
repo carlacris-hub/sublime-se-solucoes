@@ -89,8 +89,8 @@ export default function LandingPage() {
     <div className="lp-root">
       <Seo
         path="/lp"
-        title="Sites para Pequenos Negócios Locais no Brasil e em Portugal · Sublime-se"
-        description="Criamos o site da sua empresa em menos de 7 dias, com WhatsApp integrado, galeria de serviços e Google Maps, pronto para atrair e converter clientes."
+        title="Sites para Pequenos Negócios em Maricá-RJ e Região · Sublime-se"
+        description="Criamos o site da sua empresa em Maricá, no Brasil ou em Portugal em menos de 7 dias, com WhatsApp integrado, galeria de serviços e Google Maps, pronto para atrair e converter clientes."
       />
 
       {/* ── TOPBAR (minimal, no nav) ── */}
@@ -194,7 +194,7 @@ export default function LandingPage() {
           <div className="lp-proof-grid">
             <a href="https://eurowineexperience.vercel.app/" target="_blank" rel="noopener noreferrer" className="lp-proof-card lp-reveal" aria-label="Ver projeto Euro Wine Experience">
               <div className="lp-proof-img-wrap">
-                <img src="/logo.png" alt="Euro Wine Experience" className="lp-proof-placeholder" aria-hidden="true" />
+                <img src="/logo.png" alt="" className="lp-proof-placeholder" aria-hidden="true" />
                 <div className="lp-proof-overlay"><span>Ver site ↗</span></div>
               </div>
               <div className="lp-proof-info">
@@ -205,7 +205,7 @@ export default function LandingPage() {
             </a>
             <a href="https://ygorazevedo.vercel.app/" target="_blank" rel="noopener noreferrer" className="lp-proof-card lp-reveal" style={{ animationDelay: '0.1s' }} aria-label="Ver projeto Ygor Azevedo Nutrição">
               <div className="lp-proof-img-wrap">
-                <img src="/logo.png" alt="Ygor Azevedo Nutrição" className="lp-proof-placeholder" aria-hidden="true" />
+                <img src="/logo.png" alt="" className="lp-proof-placeholder" aria-hidden="true" />
                 <div className="lp-proof-overlay"><span>Ver site ↗</span></div>
               </div>
               <div className="lp-proof-info">
@@ -216,7 +216,7 @@ export default function LandingPage() {
             </a>
             <div className="lp-proof-card lp-reveal" style={{ animationDelay: '0.2s' }} aria-label="Projeto IGUIA Consultoria em Saúde">
               <div className="lp-proof-img-wrap">
-                <img src="/logo.png" alt="IGUIA Consultoria em Saúde" className="lp-proof-placeholder" aria-hidden="true" />
+                <img src="/logo.png" alt="" className="lp-proof-placeholder" aria-hidden="true" />
               </div>
               <div className="lp-proof-info">
                 <span className="lp-proof-tag">Site Institucional</span>

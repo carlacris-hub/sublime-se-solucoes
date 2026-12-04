@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
 
     <!-- Google tag (gtag.js): só carrega depois de o visitante aceitar no aviso de cookies
@@ -24,17 +25,18 @@
       try { if (localStorage.getItem('sublime-cookie-consent') === 'accepted') window.loadSublimeAnalytics(); } catch (e) {}
     </script>
 
-    <!-- SEO: title, description, canonical, og:url/title/description e twitter:title/description
+    <!-- SEO: title, description, canonical, robots, og:url/title/description/image e twitter:*
          são definidos por página em src/components/Seo.jsx -->
     <meta name="keywords" content="criação de websites, desenvolvedor web, landing pages, websites para empresas, desenvolvimento de sites, Sublime-se Soluções" />
     <meta name="author" content="Sublime-se Soluções" />
     <meta name="theme-color" content="#0a0a0f" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="robots" content="index, follow" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://solucoes.sublime-se.com/og-image.jpg" />
+    <meta property="og:image:width" content="1376" />
+    <meta property="og:image:height" content="768" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:locale:alternate" content="pt_PT" />
     <meta property="og:site_name" content="Sublime-se Soluções" />
@@ -47,22 +49,67 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-    <!-- Structured Data -->
+    <!-- Dados estruturados (schema.org): dizem ao Google quem é a empresa, onde atende e o que oferece -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Sublime-se Soluções",
-      "description": "Desenvolvimento de websites profissionais, landing pages e aplicações web para empresas.",
-      "url": "https://solucoes.sublime-se.com/",
-      "sameAs": [
-        "https://instagram.com/solucoes.sublimese",
-        "https://github.com/leomatth"
-      ],
-      "areaServed": ["Brasil", "Portugal"],
-      "currenciesAccepted": "BRL",
-      "paymentAccepted": "Pix, MB WAY",
-      "email": "diretoria@solucoes.sublime-se.com"
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://solucoes.sublime-se.com/#empresa",
+          "name": "Sublime-se Soluções",
+          "description": "Criação de sites profissionais, landing pages e automações com IA para pequenos negócios de Maricá-RJ, do Brasil e de Portugal.",
+          "url": "https://solucoes.sublime-se.com/",
+          "logo": "https://solucoes.sublime-se.com/logo.png",
+          "image": "https://solucoes.sublime-se.com/og-image.jpg",
+          "telephone": "+55 21 99869-9607",
+          "email": "diretoria@solucoes.sublime-se.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Maricá",
+            "addressRegion": "RJ",
+            "addressCountry": "BR"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Maricá" },
+            { "@type": "State", "name": "Rio de Janeiro" },
+            { "@type": "Country", "name": "Brasil" },
+            { "@type": "Country", "name": "Portugal" }
+          ],
+          "knowsLanguage": "pt-BR",
+          "currenciesAccepted": "BRL, EUR",
+          "paymentAccepted": "Pix, MB WAY",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+55 21 99869-9607",
+            "email": "diretoria@solucoes.sublime-se.com",
+            "availableLanguage": "Portuguese"
+          },
+          "sameAs": [
+            "https://instagram.com/solucoes.sublimese"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Serviços",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de sites profissionais" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing pages", "url": "https://solucoes.sublime-se.com/landing-pages-48h" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automação de atendimento e integrações com WhatsApp" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dashboards e análise de dados" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO e performance de sites" } }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://solucoes.sublime-se.com/#site",
+          "url": "https://solucoes.sublime-se.com/",
+          "name": "Sublime-se Soluções",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://solucoes.sublime-se.com/#empresa" }
+        }
+      ]
     }
     </script>
   </head>
