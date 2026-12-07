@@ -78,3 +78,10 @@
   text-decoration: underline;
   cursor: pointer;
 }
+
+/* Deixa espaço para o botão do chat (canto inferior direito) no celular. */
+@media (max-width: 640px) {
+  .cookie-banner {
+    right: 88px;
+  }
+}
