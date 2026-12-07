@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import LegalLayout from '../components/LegalLayout'
+import { WA_DISPLAY } from '../lib/contato'
 
 const EMAIL = 'diretoria@solucoes.sublime-se.com'
 
@@ -94,7 +95,7 @@ export default function Termos() {
 
       <h2>12. Contato</h2>
       <p>
-        Dúvidas sobre estes termos: <a href={`mailto:${EMAIL}`}>{EMAIL}</a> ou WhatsApp +55 21 99869-9607.
+        Dúvidas sobre estes termos: <a href={`mailto:${EMAIL}`}>{EMAIL}</a> ou WhatsApp {WA_DISPLAY}.
       </p>
     </LegalLayout>
   )

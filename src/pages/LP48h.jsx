@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import './LP48h.css'
 import Seo from '../components/Seo'
+import { waLink } from '../lib/contato'
 
 import imgIguia from '../assets/projects/iguia.jpg'
 import imgEuroWine from '../assets/projects/euro_wine.jpg'
@@ -17,7 +18,6 @@ import imgAdriano from '../assets/projects/adriano.jpg'
 
 /* ─── CONFIGURAÇÃO DE ALTA CONVERSÃO & URGÊNCIA ─── */
 const CONFIG = {
-  wa_number: '5521998699607',
   wa_message: 'Olá! Quero aproveitar a promoção da Landing Page em 48h por R$ 300.',
   vagas_mes_atual: 'Vagas limitadas', // Removido número fixo para cumprir regras PT
   vagas_proximo_mes: 'Abertas',    
@@ -27,7 +27,7 @@ const CONFIG = {
   obs_parcelamento: '*pagamento único, sem taxas ou mensalidades',
 }
 
-const WA_LINK = `https://wa.me/${CONFIG.wa_number}?text=${encodeURIComponent(CONFIG.wa_message)}`
+const WA_LINK = waLink(CONFIG.wa_message)
 
 /* ─── ÍCONES SVG ─── */
 const IconWA = () => (

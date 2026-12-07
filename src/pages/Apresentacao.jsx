@@ -7,6 +7,7 @@ import {
 import { Head } from 'vite-react-ssg';
 import './Apresentacao.css';
 import Seo from '../components/Seo';
+import { waLink as buildWaLink } from '../lib/contato';
 
 import imgEuroWine from '../assets/projects/euro_wine.jpg';
 import imgYgorNutri from '../assets/projects/ygor_nutri.jpg';
@@ -21,7 +22,6 @@ import imgGlamuor from '../assets/projects/glamuor.jpg';
 // ?roteiro=1 mostra a fala de cada slide em baixo, para ensaiar.
 // A fala de cada slide (notes) é a mesma do ROTEIRO_APRESENTACAO.md.
 
-const WA_NUMBER = '5521998699607';
 const WA_MESSAGE = 'Olá! Vi a apresentação da Sublime-se com a Carla e quero um diagnóstico gratuito para o meu negócio.';
 const SITE_SHORT = 'solucoes.sublime-se.com';
 
@@ -145,7 +145,7 @@ const SLIDES = [
 
 const MotionSection = motion.section;
 
-const waLink = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(WA_MESSAGE)}`;
+const waLink = buildWaLink(WA_MESSAGE);
 
 function SlideContent({ slide, onLogoPressStart, onLogoPressEnd }) {
   if (slide.id === 'capa') {

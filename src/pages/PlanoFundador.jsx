@@ -2,8 +2,7 @@ import React, { useState } from 'react';
 import { ChevronRight, CheckCircle2 } from 'lucide-react';
 import './PlanoFundador.css';
 import Seo from '../components/Seo';
-
-const WA_NUMBER = '5521998699607';
+import { waLink } from '../lib/contato';
 
 const BASE_FEATURES = [
   'Criação do site profissional',
@@ -41,7 +40,7 @@ export default function PlanoFundador() {
 
   const getWaLink = (plan) => {
     const msg = `Olá! Vi o Plano Fundador no Instagram e quero garantir uma das vagas (${plan}).`;
-    return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+    return waLink(msg);
   };
 
   const trackConversion = (planName) => {

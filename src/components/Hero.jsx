@@ -1,4 +1,5 @@
 import './Hero.css'
+import { waLink } from '../lib/contato'
 import heroProjectImg from '../assets/projects/euro_wine.jpg'
 
 export default function Hero() {
@@ -38,7 +39,7 @@ export default function Hero() {
             {/* WhatsApp — primary, high-conversion CTA */}
             <a
               id="hero-cta-whatsapp"
-              href="https://wa.me/5521998699607?text=Ol%C3%A1%21%20Tenho%20um%20neg%C3%B3cio%20local%20e%20gostaria%20de%20saber%20como%20melhorar%20minha%20presen%C3%A7a%20digital."
+              href={waLink('Olá! Tenho um negócio local e gostaria de saber como melhorar minha presença digital.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn hero-btn-whatsapp"
